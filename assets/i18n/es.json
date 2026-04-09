@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Attestto ID — Tu identidad digital soberana",
+    "description": "Una identidad. Cada país. Sin plataforma. Attestto ID es la cara personal de Attestto Ark — tus llaves, tus credenciales, tu nombre, firmados por ti."
+  },
+  "nav": {
+    "what": "Qué es",
+    "why": "Por qué",
+    "how": "Cómo",
+    "get": "Obtén la tuya",
+    "ark": "Ark"
+  },
+  "hero": {
+    "eyebrow": "Identidad Digital Soberana",
+    "title": "Una identidad. Cada país. Sin plataforma.",
+    "lead": "Attestto ID es tu superficie personal de identidad — llaves que tú controlas, credenciales que tú custodias, un nombre que se resuelve en cualquier lugar. Firmado por ti, verificable por cualquiera, propiedad de nadie más que tú.",
+    "cta_primary": "Obtén tu identidad",
+    "cta_secondary": "Verificar una credencial"
+  },
+  "what": {
+    "title": "¿Qué es Attestto ID?",
+    "lead": "Una identidad libre, soberana y portable. No es una cuenta. No hay formulario de registro, ni gate de correo, ni términos de plataforma.",
+    "card1_title": "Tus llaves",
+    "card1_body": "Generadas en tu dispositivo, guardadas en una bóveda local, jamás subidas. La llave es la identidad — ningún servidor de recuperación puede suplantarte.",
+    "card2_title": "Tus credenciales",
+    "card2_body": "Custodia Verifiable Credentials W3C emitidas por gobiernos, universidades, empleadores y colegios profesionales. Muéstralas en tus términos.",
+    "card3_title": "Tu nombre",
+    "card3_body": "Un nombre legible (did:sns o did:web) que resuelve a tu llave pública — en navegadores, móvil, lectores mDL y verificadores PDF."
+  },
+  "why": {
+    "title": "Por qué importa",
+    "p1": "Hoy tu identidad es alquilada. De un portal gubernamental, un login social, un proveedor SaaS de proctoring, una startup de wallets. Cualquiera puede bloquearte, perder tus datos o cerrar.",
+    "p2": "Attestto ID invierte el modelo. Tú custodias las llaves. Los emisores atestan hechos sobre ti. Los verificadores chequean firmas, no bases de datos. Ninguna capa intermedia puede revocar tu existencia.",
+    "p3": "Es un derecho ciudadano, no un producto. Gratis para siempre para personas. El comercio paga solo cuando se beneficia de la verificación."
+  },
+  "how": {
+    "title": "Cómo obtenerla",
+    "step1_title": "Instala el wallet",
+    "step1_body": "Añade la extensión Attestto ID al navegador o instala la Desktop Station. Ambas generan tu bóveda localmente en el primer arranque.",
+    "step2_title": "Reclama un nombre",
+    "step2_body": "Vincula tu llave a un identificador legible did:sns o did:web. Una sola vez, tuyo para siempre.",
+    "step3_title": "Recibe credenciales",
+    "step3_body": "Licencias gubernamentales, títulos profesionales, certificados académicos, pruebas laborales — cualquier emisor que soporte el Open Credential Handoff Protocol puede entregarte una credencial."
+  },
+  "get": {
+    "title": "Obtén tu identidad hoy",
+    "lead": "Gratis. Sin cuenta. Sin correo. Elige tu superficie y empieza.",
+    "extension": "Extensión de navegador",
+    "extension_body": "Chrome, Brave, Edge — para verificación web cotidiana y login sin contraseña.",
+    "desktop": "Desktop Station",
+    "desktop_body": "macOS, Windows, Linux — para emisión, firma, proctoring y verificación offline.",
+    "mobile": "Móvil (PWA)",
+    "mobile_body": "Instala desde el navegador del teléfono — presenta credenciales, escanea QRs, firma documentos en cualquier lugar."
+  },
+  "footer": {
+    "tagline": "Attestto ID — tu identidad soberana, gratis para siempre.",
+    "org": "Sitio del proyecto",
+    "ark": "Sobre Ark",
+    "verify": "Verificar",
+    "github": "Código fuente"
+  }
+}

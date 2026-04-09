@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Attestto ID — Your Sovereign Digital Identity",
+    "description": "One identity. Every country. No platform. Attestto ID is the personal surface of the Attestto Ark — your keys, your credentials, your name, signed by you."
+  },
+  "nav": {
+    "what": "What",
+    "why": "Why",
+    "how": "How",
+    "get": "Get yours",
+    "ark": "Ark"
+  },
+  "hero": {
+    "eyebrow": "Sovereign Digital Identity",
+    "title": "One identity. Every country. No platform.",
+    "lead": "Attestto ID is your personal identity surface — keys you control, credentials you hold, a name that resolves anywhere. Signed by you, verifiable by anyone, owned by no one but you.",
+    "cta_primary": "Get your identity",
+    "cta_secondary": "Verify a credential"
+  },
+  "what": {
+    "title": "What is Attestto ID?",
+    "lead": "A free, sovereign, portable identity. It is not an account. There is no sign-up form, no email gate, no platform terms.",
+    "card1_title": "Your keys",
+    "card1_body": "Generated on your device, stored in a local vault, never uploaded. The key is the identity — no recovery server can impersonate you.",
+    "card2_title": "Your credentials",
+    "card2_body": "Hold W3C Verifiable Credentials issued by governments, schools, employers, and professional colleges. Show them on your terms.",
+    "card3_title": "Your name",
+    "card3_body": "A human-readable name (did:sns or did:web) that resolves to your public key — across browsers, mobile, mDL readers, and PDF verifiers."
+  },
+  "why": {
+    "title": "Why this matters",
+    "p1": "Today your identity is leased. From a government portal, a social login, a SaaS proctoring vendor, a wallet startup. Each one can lock you out, lose your data, or shut down.",
+    "p2": "Attestto ID flips the model. You hold the keys. Issuers attest to facts about you. Verifiers check signatures, not databases. No middle layer can revoke your existence.",
+    "p3": "It is a citizen right, not a product. Free forever for individuals. Commerce pays only when it benefits from verification."
+  },
+  "how": {
+    "title": "How to get one",
+    "step1_title": "Install the wallet",
+    "step1_body": "Add the Attestto ID browser extension or install the Desktop Station. Both generate your vault locally on first run.",
+    "step2_title": "Claim a name",
+    "step2_body": "Bind your key to a human-readable did:sns or did:web identifier. One time, yours forever.",
+    "step3_title": "Receive credentials",
+    "step3_body": "Government licenses, professional titles, academic records, employment proofs — any issuer that supports the Open Credential Handoff Protocol can hand you a credential."
+  },
+  "get": {
+    "title": "Get your identity today",
+    "lead": "Free. No account. No email. Pick your surface and start.",
+    "extension": "Browser extension",
+    "extension_body": "Chrome, Brave, Edge — for everyday web verification and passwordless login.",
+    "desktop": "Desktop Station",
+    "desktop_body": "macOS, Windows, Linux — for issuance, signing, proctoring, and offline verification.",
+    "mobile": "Mobile (PWA)",
+    "mobile_body": "Install from your phone browser — present credentials, scan QRs, sign documents on the go."
+  },
+  "footer": {
+    "tagline": "Attestto ID — your sovereign identity, free forever.",
+    "org": "Project home",
+    "ark": "About Ark",
+    "verify": "Verify",
+    "github": "Source"
+  }
+}
